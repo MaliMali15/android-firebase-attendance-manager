@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/dashboard"
+        android:icon="@drawable/dashboard"
+        android:title="@string/dashItem" />
+    <item
+        android:id="@+id/subjectsList"
+        android:icon="@drawable/add_subjects"
+        android:title="@string/sublistItem"/>
+    <item
+        android:id="@+id/stats"
+        android:icon="@drawable/bar_chart"
+        android:title="@string/statItem" />
+    <item
+        android:id="@+id/profile"
+        android:icon="@drawable/person"
+        android:title="@string/optionItem" />
+</menu>

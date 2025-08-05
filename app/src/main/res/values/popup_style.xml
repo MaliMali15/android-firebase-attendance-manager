@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="customContextMenuStyle" parent="Widget.AppCompat.PopupMenu">
+        <item name="popupMenuStyle">@drawable/context_menu_background</item>
+    </style>
+    
+    <style name="customPopUpMenu" parent="Theme.AppCompat.DayNight">
+        <item name="popupMenuStyle">@style/customContextMenuStyle</item>
+    </style>
+
+
+</resources>

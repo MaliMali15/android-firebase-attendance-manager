@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "687951214841",
+    "project_id": "bunkmanager-32741",
+    "storage_bucket": "bunkmanager-32741.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:687951214841:android:5eb0b663bb5b741a688a28",
+        "android_client_info": {
+          "package_name": "com.example.bunkmanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAszXOPEMeKBSHvOzUUgoqxuNmNumBiQBI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
